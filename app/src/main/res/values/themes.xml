@@ -5,5 +5,10 @@
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
+    <style name="Base.Theme.MyCourseKayfa.WithActionBar" parent="Theme.Material3.DayNight">
+        <!-- Customize your light theme here-->
+    </style>
+
     <style name="Theme.MyCourseKayfa" parent="Base.Theme.MyCourseKayfa" />
+    <style name="Theme.MyCourse.WithActionBar" parent="Base.Theme.MyCourseKayfa.WithActionBar" />
 </resources>
